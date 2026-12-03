@@ -9,3 +9,10 @@ Este proyecto consiste en una calculadora sencilla realizada en Java para la asi
 La calculadora permite sumar, restar y multiplicar dos números enteros.
 
 Edición del readme desde github.
+
+
+
+
+
+También se ha probado el funcionamiento de Git desde un repositorio clonado.
+
