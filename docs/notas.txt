@@ -1,0 +1,5 @@
+fetch: Descarga los cambios del repositorio remoto sin modificar mis archivos.
+pull: Descarga los cambios del repositorio remoto y los incorpora a mi rama.
+push: Sube los commits de mi ordenador al repositorio remoto.
+merge: Sirve para unir los cambios de una rama con otra.
+clone: Crea una copia de un repositorio en mi ordenador.
