@@ -16,3 +16,4 @@ Edición del readme desde github.
 
 También se ha probado el funcionamiento de Git desde un repositorio clonado.
 
+La calculadora está programada utilizando métodos sencillos de Java.
