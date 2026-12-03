@@ -13,6 +13,6 @@ public class Calculadora {
     }
 
     public static void main(String[] args) {
-        System.out.println("CalculadoraDAM");
+        System.out.println("Bienvenido a la calculadora");
     }
 }
